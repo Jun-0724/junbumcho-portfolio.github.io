@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JunBum Cho - Electronics Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f8fafd;
+            color: #333;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+        .profile-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 6px solid #0055aa;
+            box-shadow: 0 10px 30px rgba(0, 85, 170, 0.25);
+            margin-bottom: 25px;
+        }
+        h1 {
+            font-size: 4.8rem;
+            color: #0a2540;
+            letter-spacing: -3px;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 1.65rem;
+            color: #0055aa;
+            font-weight: 500;
+        }
+
+        h2 {
+            font-size: 2.8rem;
+            color: #0a2540;
+            margin: 80px 0 35px;
+            border-bottom: 4px solid #00a3e0;
+            padding-bottom: 12px;
+            display: inline-block;
+        }
+
+        /* Project Cards */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 35px;
+            margin-top: 30px;
+        }
+        .project-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+        .project-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .project-content {
+            padding: 25px;
+        }
+        .project-card h3 {
+            font-size: 1.9rem;
+            color: #0055aa;
+            margin-bottom: 12px;
+        }
+        .learned {
+            background: #f0f7ff;
+            border-left: 5px solid #00a3e0;
+            padding: 15px;
+            margin-top: 18px;
+            font-style: italic;
+            color: #004488;
+        }
+
+        ul {
+            margin: 15px 0 15px 25px;
+        }
+
+        .contact {
+            text-align: center;
+            margin: 90px 0 50px;
+            font-size: 1.3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <img src="images/profile.jpg" alt="JunBum Cho" class="profile-photo"> <!-- Upload your photo to 'images/profile.jpg' in your GitHub repo -->
+            <h1>JUNBUM CHO</h1>
+            <p class="tagline">High School Student at Boren Sino-Canadian School | Electronics Engineering Enthusiast<br>Circuit Design · PCB Layout · Hardware Repair</p>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>Hi, I'm JunBum Cho, a passionate high school student at Boren Sino-Canadian School in Jiangmen City, Guangdong Province. I have a strong interest in electronics engineering and how hardware interacts with software in modern computing systems. Through hands-on projects, I enjoy designing circuits, creating PCBs, soldering, and troubleshooting real devices.</p>
+        </section>
+
+        <section>
+            <h2>Skills & Tools</h2>
+            <ul>
+                <li><strong>Design Tools:</strong> KiCad, Eagle, LTSpice (Circuit Simulation)</li>
+                <li><strong>Hardware:</strong> Soldering (THT & SMD), Multimeter, Oscilloscope, Debugging</li>
+                <li><strong>Microcontrollers:</strong> Arduino, ESP32, Basic STM32</li>
+                <li><strong>Languages:</strong> C/C++, Arduino Sketch, Basic Python</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Project Showcase</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <img src="https://solderingmind.com/?attachment_id=9151" alt="RGB LED Controller Schematic" class="project-img">
+                    <div class="project-content">
+                        <h3>RGB LED Controller</h3>
+                        <p>Designed and built a PWM RGB LED driver with color mixing, brightness control, and overcurrent protection.</p>
+                        <ul>
+                            <li>Full schematic + PCB designed in KiCad</li>
+                            <li>Prototyped with Arduino then moved to standalone circuit</li>
+                            <li>Stable 12V to 5V power regulation</li>
+                        </ul>
+                        <p class="learned">What I learned: Noise reduction techniques, proper decoupling, and thermal management on PCBs. Future plan: Add Wi-Fi control using ESP32.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <img src="https://i.ytimg.com/vi/FVzeIe50Npc/sddefault.jpg" alt="Audio Amplifier Repair" class="project-img">
+                    <div class="project-content">
+                        <h3>Audio Amplifier Repair & Upgrade</h3>
+                        <p>Repaired an old portable audio amplifier by replacing damaged capacitors and upgrading operational amplifiers for better sound quality.</p>
+                        <ul>
+                            <li>Diagnosed faults using oscilloscope</li>
+                            <li>Replaced electrolytic capacitors and op-amps</li>
+                            <li>Added basic tone control circuit</li>
+                        </ul>
+                        <p class="learned">What I learned: Real failure modes of aging components and how to safely desolder and upgrade analog circuits.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Future Goals</h2>
+            <ul>
+                <li>Master multi-layer PCB design and high-speed routing</li>
+                <li>Learn FPGA and Verilog hardware description language</li>
+                <li>Build a complete IoT project with wireless communication</li>
+                <li>Participate in open-source hardware projects</li>
+            </ul>
+        </section>
+
+        <div class="contact">
+            <h2>Contact</h2>
+            <p>Email: <strong>zjf200724@gmail.com</strong><br>
+               GitHub: <strong>github.com/Jun0724</strong><br>
+               Location: Jiangmen City, Guangdong Province, Boren Sino-Canadian School</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
